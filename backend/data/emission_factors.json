@@ -1,0 +1,16 @@
+{
+  "description": "Vehicle emission factors for light-duty gasoline vehicles in Canada",
+  "source": "National Inventory Report (NIR) - Environment and Climate Change Canada",
+  "url": "https://data-donnees.az.ec.gc.ca/data/substances/monitor/canada-s-official-greenhouse-gas-inventory/",
+  "year": 2025,
+  "vehicle_type": "light_duty_gasoline_average",
+  "emissions_per_km": {
+    "CO2_g": 250,
+    "CH4_g": 0.02,
+    "N2O_g": 0.002,
+    "PM2_5_g": 0.012,
+    "NOx_g": 0.34,
+    "CO_g": 2.8
+  },
+  "notes": "Average values for Canadian light-duty gasoline vehicles. Values in grams per kilometer."
+}

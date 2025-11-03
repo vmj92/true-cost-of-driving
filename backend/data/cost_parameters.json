@@ -1,0 +1,67 @@
+{
+  "description": "Cost parameters for calculating total social cost of driving in Canada",
+  "currency": "CAD",
+  "base_year": 2021,
+  "reference_year": 2025,
+
+  "social_cost_carbon": {
+    "description": "Social cost of greenhouse gases",
+    "source": "Environment and Climate Change Canada",
+    "url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/science-research-data/social-cost-ghg.html",
+    "discount_rate": "2%",
+    "SC_CO2_per_tonne": 271,
+    "SC_CH4_per_tonne": 2396,
+    "SC_N2O_per_tonne": 73932,
+    "notes": "Values in CAD 2021 dollars with 2% discount rate for 2025"
+  },
+
+  "health_costs": {
+    "description": "Health costs from air pollution",
+    "source": "Health Canada - Health Impacts of Air Pollution in Canada 2021",
+    "url": "https://www.canada.ca/en/health-canada/services/publications/healthy-living/health-impacts-air-pollution-2021.html",
+    "context": "15,300 premature deaths/year, total cost $120 billion/year",
+    "PM2_5_cost_per_gram": 150,
+    "NOx_cost_per_gram": 5,
+    "notes": "Estimated values derived from total national health burden divided by transport emissions"
+  },
+
+  "accident_costs": {
+    "description": "Social costs of traffic collisions",
+    "source": "Transport Canada - Social Costs of Collisions 2020",
+    "url": "https://tc.canada.ca/en/road-transportation/statistics-data/statistics-data-road-safety/2020-statistics-social-costs-collisions-canada",
+    "cost_per_vkt": 0.12,
+    "notes": "CAD per vehicle-kilometer traveled, national average social cost"
+  },
+
+  "value_of_time": {
+    "description": "Economic value of time for congestion calculations",
+    "source": "Statistics Canada - Census Journey to Work + IRPP studies",
+    "url": "https://www12.statcan.gc.ca/census-recensement/2021/rt-td/jtw-ddt-eng.cfm",
+    "hourly_rate_CAD": 27.36,
+    "commute_factor": 0.5,
+    "effective_rate": 13.68,
+    "notes": "50% of median hourly wage for home-work commute trips"
+  },
+
+  "traffic_speeds": {
+    "description": "Average traffic speeds for congestion delay calculation",
+    "free_flow_kmh": 50,
+    "congested_average_kmh": 35,
+    "notes": "Canadian urban average speeds, used when real-time data unavailable"
+  },
+
+  "visible_costs": {
+    "description": "Direct costs paid by driver",
+    "fuel_and_wear_per_km": 0.20,
+    "parking_urban_average": 3.00,
+    "parking_downtown_average": 5.00,
+    "notes": "CAD, Canadian urban averages 2024-2025"
+  },
+
+  "other_costs": {
+    "description": "Additional external costs (noise, infrastructure)",
+    "noise_per_km": 0.03,
+    "infrastructure_per_km": 0.02,
+    "notes": "Estimates based on provincial maintenance budgets and noise pollution studies"
+  }
+}
