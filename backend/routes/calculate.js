@@ -99,8 +99,8 @@ router.get('/health', (req, res) => {
  */
 router.get('/parameters', async (req, res) => {
   try {
-    const emissionFactors = await import('../data/emission_factors.json', { assert: { type: 'json' } });
-    const costParams = await import('../data/cost_parameters.json', { assert: { type: 'json' } });
+    const emissionFactors = await import('../data/emission_factors.json', { with: { type: 'json' } });
+    const costParams = await import('../data/cost_parameters.json', { with: { type: 'json' } });
 
     res.json({
       success: true,

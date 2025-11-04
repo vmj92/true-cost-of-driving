@@ -3,8 +3,8 @@
  * Implements all cost calculations based on Canadian government data sources
  */
 
-import emissionFactors from '../data/emission_factors.json' assert { type: 'json' };
-import costParams from '../data/cost_parameters.json' assert { type: 'json' };
+import emissionFactors from '../data/emission_factors.json' with { type: 'json' };
+import costParams from '../data/cost_parameters.json' with { type: 'json' };
 
 /**
  * Calculate total true cost of a driving trip
